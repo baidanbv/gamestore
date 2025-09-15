@@ -1,0 +1,7 @@
+.DS_Store
+/.srv/*
+build
+!/.srv/custom.ini
+/plugins/akismet
+/plugins/hello.php
+/node_modules
