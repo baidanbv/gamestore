@@ -5,3 +5,5 @@ build
 /plugins/akismet
 /plugins/hello.php
 /node_modules
+*.fig
+/Figma_GameStore.fig
