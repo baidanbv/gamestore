@@ -1,0 +1,25 @@
+/* Variables */
+:root {
+	--action-main: rgba(14, 13, 15, 0.64);
+	--divider-main: rgba(14, 13, 15, 0.08);
+	--text-primary: #0e0d0f;
+}
+.dark-mode-gamestore {
+	--action-main: rgba(255, 255, 255, 0.64);
+	--divider-main: rgba(255, 255, 255, 0.12);
+	--text-primary: #ffffff;
+}
+
+.wp-block-blocks-gamestore-block-header {
+	.inner-header {
+		.left-section {
+			.block-editor-inner-blocks {
+				.block-editor-block-list__layout {
+					display: flex;
+					gap: 48px;
+					align-items: center;
+				}
+			}
+		}
+	}
+}
