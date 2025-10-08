@@ -1,5 +1,6 @@
 .wp-block-blocks-gamestore-block-header {
 	position: relative;
+	z-index: 100;
 	width: 100%;
 	background-color: var(--background-default, #fafafa);
 	color: var(--text-primary);

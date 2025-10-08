@@ -1,0 +1,77 @@
+:root {
+	 --mask-gradient: linear-gradient(270deg, rgba(14, 13, 15, 0%) 0%, #ececec 79.5%);
+  --mask-gradient-second: linear-gradient(180deg, var(--background-0, rgba(250, 250, 250, 0.00)) 0%, var(--background-default, #FAFAFA) 100%);
+}
+.dark-mode-gamestore {
+	--mask-gradient: linear-gradient(270deg, rgba(14, 13, 15, 0) 0%, #0d0b0f 79.5%);
+	--mask-gradient-second: linear-gradient(180deg, var(--background-0, rgba(14, 13, 15, 0.00)) 0%, var(--background-default, #0E0D0F) 100%);
+}
+body .is-layout-constrained .wp-block-blocks-gamestore-block-hero {
+	overflow: hidden !important;
+	width: 100% !important;
+}
+.slide-item-image {
+	.slide-item-title {
+		margin: 15px 0;
+		font-weight: 600;
+		font-size: 18px;
+		text-align: center;
+	}
+	.slide-item-image-wrapper {
+		width: 100%;
+		height: 100px;
+		border-radius: 10px;
+		overflow: hidden;
+		background-color: #ccc;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		margin-bottom: 5px;
+	}
+}
+.wp-block-blocks-gamestore-block-hero {
+	padding-left: var(--wp--style--root--padding-left);
+	padding-right: var(--wp--style--root--padding-right);
+	.video-bg,
+	.image-bg {
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 980px;
+		object-fit: cover;
+		z-index: 0;
+	}
+	.hero-content {
+		color: #fff !important;
+	}
+	.hero-button {
+		border-radius: 5px;
+		display: inline-flex;
+		padding: 20px 32px;
+		justify-content: center;
+		align-items: center;
+		font-size: 14px;
+		font-weight: 700;
+		line-height: 1;
+		letter-spacing: 2.1px;
+		text-transform: uppercase;
+		background: var(
+			--text-gradient,
+			linear-gradient(90deg, #3dafe2 0%, #6f76c0 100%)
+		);
+		color: #ffffff;
+		text-decoration: none;
+	}
+	.gamestore-shadow {
+		box-shadow: 0 16px 24px 0 rgba(61, 175, 226, 0.48);
+	}
+	.hero-slider {
+		padding-left: 1.5rem;
+		.swiper-wrapper {
+			.dark-logo {
+				display: block !important;
+			}
+		}
+	}
+}

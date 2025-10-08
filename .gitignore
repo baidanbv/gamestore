@@ -7,3 +7,4 @@ build
 /node_modules
 *.fig
 Figma_GameStore.fig
+*.mp4
