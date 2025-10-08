@@ -1,0 +1,28 @@
+body .is-layout-constrained .wp-block-blocks-gamestore-games-line {
+	margin-right: calc(var(--wp--style--root--padding-right) * -1) !important;
+	margin-left: calc(var(--wp--style--root--padding-left) * -1) !important;
+	.slider-container {
+		width: 100vw;
+		overflow: hidden;
+		position: relative;
+		.game-slider-wrapper {
+			display: flex;
+			transition: transform 0.35s linear;
+			transition-timing-function: linear;
+			.game-item {
+				padding: 0 8px;
+				border-radius: 8px;
+				overflow: hidden;
+				margin: 0 4px;
+				width: 267px;
+				height: 403px;
+				img {
+					width: 100%;
+					height: 100%;
+					object-fit: cover;
+					border-radius: 8px;
+				}
+			}
+		}
+	}
+}

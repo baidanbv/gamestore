@@ -69,6 +69,9 @@ body .is-layout-constrained .wp-block-blocks-gamestore-block-hero {
 	.hero-slider {
 		padding-left: 1.5rem;
 		.swiper-wrapper {
+			.slide-item {
+				margin-right: 107px;
+			}
 			.dark-logo {
 				display: block !important;
 			}

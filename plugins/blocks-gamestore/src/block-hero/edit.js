@@ -235,7 +235,7 @@ export default function Edit({ attributes, setAttributes }) {
 							onChange={(value) => setAttributes({ linkAnchor: value })}
 						/>
 					</div>
-					{slides.length > 0 && (
+					{slides?.length > 0 && (
 						<div className="hero-slider ">
 							<div className="slider-container wrapper">
 								<div className="swiper-wrapper">
