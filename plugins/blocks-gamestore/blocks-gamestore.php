@@ -20,6 +20,7 @@ if (!defined('ABSPATH')) {
 define('DYNAMIC_VIEW_PATH', plugin_dir_path(__FILE__) . 'dynamic-view/');
 
 require_once DYNAMIC_VIEW_PATH . 'games-line-view.php';
+require_once DYNAMIC_VIEW_PATH . 'recent-news-view.php';
 
 /**
  * Registers the block using the metadata loaded from the `block.json` file.
@@ -33,6 +34,9 @@ function create_block_blocks_gamestore_block_init()
 
 	register_block_type(__DIR__ . "/build/block-games-line", [
 		'render_callback' => 'games_line_view',
+	]);
+	register_block_type(__DIR__ . "/build/block-recent-news", [
+		'render_callback' => 'recent_news_view',
 	]);
 
 }
